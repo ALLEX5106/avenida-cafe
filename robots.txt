@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://avenida-cafe.vercel.app/sitemap.xml
